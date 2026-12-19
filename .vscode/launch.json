@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Debug KV Store",
+            "type": "cppdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/kvstore",
+            "cwd": "${workspaceFolder}",
+            "MIMode": "gdb",
+            "miDebuggerPath": "/usr/bin/gdb",
+            "stopAtEntry": false
+        }
+    ]
+}

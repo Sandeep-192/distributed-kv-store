@@ -1,0 +1,15 @@
+# Build directory
+build/
+
+# Compiled object files
+*.o
+
+# Generated executables
+*.out
+/kvstore
+
+# VS Code local settings
+.vscode/*
+
+# Keep shared debugging configuration
+!.vscode/launch.json
